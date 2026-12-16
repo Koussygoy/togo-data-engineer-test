@@ -1,0 +1,19 @@
+
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Environnements Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Fichiers temporaires
+*.log
+.pytest_cache/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
